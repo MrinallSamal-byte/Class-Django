@@ -5,3 +5,4 @@
 - 2026-05-06: Added a reminder to test the happy path again after the next change.
 - 2026-05-08: Checked the notes against the current state of the repo.
 - 2026-05-09: Reviewed the recent layout tweaks and noted one spacing detail to revisit.
+- 2026-05-13: Flagged a duplicate sentence in the docs for a future tidy-up.
