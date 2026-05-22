@@ -8,3 +8,4 @@
 - 2026-05-13: Flagged a duplicate sentence in the docs for a future tidy-up.
 - 2026-05-18: Looked through the recent changes once more before moving on.
 - 2026-05-19: Noted a small improvement for the error messages and moved on.
+- 2026-05-22: Quick pass over open items; moved the small doc improvements to the top of the list.
