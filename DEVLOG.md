@@ -9,3 +9,4 @@
 - 2026-05-18: Looked through the recent changes once more before moving on.
 - 2026-05-19: Noted a small improvement for the error messages and moved on.
 - 2026-05-22: Quick pass over open items; moved the small doc improvements to the top of the list.
+- 2026-05-25: Short refamiliarisation pass after some time away from this project.
