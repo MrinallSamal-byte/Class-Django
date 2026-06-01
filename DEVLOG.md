@@ -11,3 +11,4 @@
 - 2026-05-22: Quick pass over open items; moved the small doc improvements to the top of the list.
 - 2026-05-25: Short refamiliarisation pass after some time away from this project.
 - 2026-05-30: Brief check-in: re-ran the usual commands and jotted down the result.
+- 2026-06-01: Short tidy-up of my personal notes for this repo.
