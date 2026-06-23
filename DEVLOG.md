@@ -12,3 +12,4 @@
 - 2026-05-25: Short refamiliarisation pass after some time away from this project.
 - 2026-05-30: Brief check-in: re-ran the usual commands and jotted down the result.
 - 2026-06-01: Short tidy-up of my personal notes for this repo.
+- 2026-06-23: Reviewed the project's open questions and closed a couple of them mentally.
