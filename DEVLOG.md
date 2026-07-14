@@ -14,3 +14,4 @@
 - 2026-06-01: Short tidy-up of my personal notes for this repo.
 - 2026-06-23: Reviewed the project's open questions and closed a couple of them mentally.
 - 2026-07-14: Kept things short today: just a review pass and a note for next time.
+- 2026-07-14: Summarised what is in this repo for my own future reference.
