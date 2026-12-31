@@ -15,3 +15,4 @@
 - 2026-06-23: Reviewed the project's open questions and closed a couple of them mentally.
 - 2026-07-14: Kept things short today: just a review pass and a note for next time.
 - 2026-07-14: Summarised what is in this repo for my own future reference.
+- 2026-12-31: checked that the examples still run without changes.
